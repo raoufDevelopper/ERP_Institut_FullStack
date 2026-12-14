@@ -28,9 +28,11 @@ local et en ligne, avec synchronisation des données.
 
 ## Équipe
 
-- Responsable du projet : Raouf
-- Collaborateur frontend : Sarutobi-35
-- Collaborateur frontend : bleach-69
+- Responsable du projet : Raouf Developper
+- Concepteur Backend : Raouf Developper
+- Collaborateur frontend-1 : Raouf Developper
+- Collaborateur frontend-2 : bleach602
+- Collaborateur frontend-3 : Sarutobi-35
 
 ## Statut
 
